@@ -1,0 +1,59 @@
+Part 1 - What is Pandas?
+Pandas Is a python libaray that use fro working in data,
+
+It helps us:
+
+Read data
+Store data
+Clean data
+Analyze data
+Filter data
+Modify data
+Save data
+---------------------------------------------------------------------------------------------------------------------------
+***why do we use Pandas:
+Pandas allows us to:
+
+Search data
+Filter rows
+Find averages
+Remove duplicates
+Handle missing values
+Create reports
+Analyze millions of records in seconds
+--------------------------------------------------------------------------------------------------------------------------
+What is a Series?:
+
+A Pandas Series is a one-dimensional array that stores data along with an index.
+
+---------------------------------------------------------------------------------------------------------------------------
+
+Features of Series
+
+A Series:
+
+Stores one column of data
+Has an index
+Can store integers
+Can store floats
+Can store strings
+Can store booleans
+Can store mixed data (though not recommended)
+Supports mathematical operations
+Supports filtering
+Supports indexing
+Supports slicing
+
+----------------------------------------------------------------------------------------------------------------------------
+
+| Method           | Description                              |
+| ---------------- | ---------------------------------------- |
+| From List        | Most common way to create a Series       |
+| From Tuple       | Create from an immutable sequence        |
+| From Dictionary  | Dictionary keys become the index         |
+| From Scalar      | Repeat one value across multiple indexes |
+| Empty Series     | Create a Series with no data yet         |
+| From NumPy Array | Create from a NumPy array                |
+| Custom Index     | Provide your own index labels            |
+| With Name        | Assign a name to the Series              |
+| With `dtype`     | Specify the data type explicitly         |

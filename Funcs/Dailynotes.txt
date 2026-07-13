@@ -1,0 +1,5 @@
+Checked emails and reviewed pending tasks.
+Attended the daily stand-up meeting.
+Executed smoke test cases on the latest build.
+Logged defects in Jira with proper steps and screenshots.
+Performed API testing using Postman.
